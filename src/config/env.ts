@@ -1,7 +1,7 @@
 import dotenv from 'dotenv';
 dotenv.config({ path: '.env.local' });
 
-const requiredVars: string[] = [];
+const requiredVars: string[] = ['OPENAI_API_KEY'];
 
 requiredVars.forEach((key) => {
   if (!process.env[key]) {

@@ -1,6 +1,6 @@
-const config = require('./src/config/env');
+import config from './src/config/env.ts';
+import app from './src/server.ts';
 
-const app = require('./src/server');
 const PORT = config.port;
 
 app.listen(PORT, () => {

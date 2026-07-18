@@ -22,6 +22,6 @@ export const createChatStream = (prompt: string) => {
       - Do not reply with anything outside this application or general financial topics.
       - Gently guide users back if they wander off-topic.
     `,
-    maxOutputTokens: 200,
+    maxOutputTokens: 512,
   });
 };

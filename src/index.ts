@@ -1,5 +1,5 @@
-import config from './src/config/env.ts';
-import app from './src/server.ts';
+import config from './config/env';
+import app from './server';
 
 const PORT = config.port;
 

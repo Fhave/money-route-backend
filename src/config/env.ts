@@ -1,7 +1,7 @@
 import dotenv from 'dotenv';
 dotenv.config({ path: '.env.local' });
 
-const requiredVars = [];
+const requiredVars: string[] = [];
 
 requiredVars.forEach((key) => {
   if (!process.env[key]) {
